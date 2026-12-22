@@ -16,7 +16,7 @@
   <img alt="GitHub code size in bytes" src="https://img.shields.io/github/languages/code-size/yoshitaka-k/sunga">
 </p>
 
-Rust の勉強がてら、自分用に Image Resizer ってことで、Sunga（寸画）でも作ってみようと思って作成なぅ。
+自分用に Image Resizer ってことで、Sunga（寸画）でも作ってみようと思って作成なぅ。
 
 フォルダや画像をドロップすると、設定したサイズまたは倍率でその場でリサイズします。出力先が空なら元ファイルを上書きし、指定していれば相対パスを保ったままそちらへ書き出します。
 
